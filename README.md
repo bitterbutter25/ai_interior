@@ -1,6 +1,4 @@
-# AI Interior
-
-오늘의집 × Pinterest × ChatGPT 느낌을 합친 AI 인테리어 서비스 프로토타입.
+# ai interior
 
 ## 실행 방법
 
@@ -9,9 +7,23 @@ pip install -r requirements.txt
 python app.py
 ```
 
+혹은
+아나콘다 프롬프트 실행
+```
+pip install virtualenv
+mkdir creative
+cd creative
+virtualenv venv
+```
+venv 활성화 확인
+```
+venv\Scripts\activate
+pip install flask
+```
+
 브라우저에서 http://127.0.0.1:5000 접속.
 
-## 완성된 플로우
+## 사용자 흐름
 
 HOME → 사진 업로드 → (AI 분석 로딩) → 평면도 확인 → 프롬프트 입력 → (AI 생성) → 결과 → 가구 클릭 → 상품 추천 Drawer
 
@@ -22,7 +34,7 @@ HOME → 사진 업로드 → (AI 분석 로딩) → 평면도 확인 → 프롬
 - **Phase 3 (동작)** — upload.js(드래그앤드롭/미리보기), loading.js(진행률 애니메이션), prompt.js(태그 자동입력), result.js(저장/공유), recommend.js(가구 클릭 → Drawer)
 - **Phase 4 (AI 연동)** — Flask 라우트가 실제로 파일을 받아 저장하고, `ai_backend.py`가 이미지를 처리해 `static/generated/`에 결과를 저장. `database.py`가 가구 상품 mock DB 역할.
 
-## ⚠️ Mock으로 처리된 부분 (실제 서비스 전환 시 교체 필요)
+## Mock으로 처리된 부분 (실제 서비스 전환 시 교체 필요)
 
 | 파일 | 현재 상태 | 실제 서비스에서 할 일 |
 |---|---|---|
