@@ -21,6 +21,9 @@ venv\Scripts\activate
 pip install flask
 ```
 
+파일 다운로드 후 VS CODE에서 다운로드 받음 파일 오픈
+오픈 후 app.py에 들어가서 마우스 우클릭 후 run python(Terminal) 클릭
+
 브라우저에서 http://127.0.0.1:5000 접속.
 
 ## 사용자 흐름
